@@ -1,5 +1,3 @@
-# Network-Traffic-Analysis-Using-Splunk
-SOC lab capturing network packets in Wireshark and analyzing traffic in Splunk Enterprise
 # Network Traffic Analysis Using Splunk SIEM
 Recently, I completed a hands-on SOC project on my Windows 11 lab environment (**X-Alpha**) to understand how raw network packets are collected, parsed, and analyzed for security monitoring.
 
